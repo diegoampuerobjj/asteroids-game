@@ -41,8 +41,8 @@ def main():
         for asteroid in asteroids:
             for bullet in shots:
                 if bullet.collide(asteroid):
-                    asteroid.kill()
                     bullet.kill()
+                    asteroid.split()
         
         screen.fill("black")
         for obj in drawable:
